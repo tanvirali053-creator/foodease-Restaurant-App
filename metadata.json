@@ -1,0 +1,6 @@
+{
+  "name": "FoodEase — Artisanal Dining & Kitchen Management",
+  "description": "Order signature dishes, reserve dining tables, track live orders, and manage restaurant operations with FoodEase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

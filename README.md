@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/31b30884-45d8-477f-8789-fa706722800e
+
 # FoodEase — Restaurant Ordering, Table Reservation & Manager Suite
 
 FoodEase is a full-stack restaurant platform built with **React + TypeScript + Tailwind CSS**, an **Express.js** REST API (`server.ts`), **Firebase Authentication** (Google Sign-In & Email/Password), and **Cloud Firestore** with hardened security rules.
@@ -47,3 +51,7 @@ FoodEase is a full-stack restaurant platform built with **React + TypeScript + T
    npm run lint
    npx eslint firestore.rules
    ```
+
+
+https://github.com/user-attachments/assets/d477ade6-5a7c-4b11-8671-02eda0c5a250
+
